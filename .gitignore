@@ -1,0 +1,72 @@
+# =========================
+# GLOBAL
+# =========================
+
+# logs
+*.log
+
+# temp
+*.tmp
+*.temp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# locks
+*.lock
+
+# sqlite temp files
+*.sqlite-shm
+*.sqlite-wal
+
+# =========================
+# CACHE
+# =========================
+
+.cache/
+**/cache/
+**/Cache/
+**/GPUCache/
+
+# =========================
+# FIREFOX
+# =========================
+
+.config/firefox/*/cache2/
+.config/firefox/*/startupCache/
+.config/firefox/*/minidumps/
+.config/firefox/*/crashes/
+.config/firefox/*/shader-cache/
+.config/firefox/*/datareporting/
+.config/firefox/*/saved-telemetry-pings/
+
+.config/firefox/*/*.lock
+
+# session / runtime files
+.config/firefox/*/sessionstore-backups/
+
+# =========================
+# CHROMIUM / BROWSERS
+# =========================
+
+.config/chromium/
+.config/google-chrome/
+.config/BraveSoftware/
+
+# =========================
+# DISCORD / ELECTRON APPS
+# =========================
+
+.config/discord/
+.config/discordcanary/
+.config/Slack/
+
+# =========================
+# MISC HEAVY CONFIGS
+# =========================
+
+.config/Code/Cache/
+.config/Code/CachedData/
+.config/Code/User/workspaceStorage/
